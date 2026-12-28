@@ -1,8 +1,8 @@
 # Mini-projet Blockchain — FMToken sur Sepolia
 
 **Étudiant :** Fadi Mechi  
-**Classe :** à compléter  
-**Date :** à compléter
+**Classe :** 5EET
+
 
 ## 1. Objectif
 
